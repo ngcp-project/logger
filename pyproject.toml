@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "logger"
+version = "0.1.0a"
+description = "Logger utilities for XBee and other apps"
+requires-python = ">=3.8"
+authors = [{ name = "Joshua Ho" }]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
